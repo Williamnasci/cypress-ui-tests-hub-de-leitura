@@ -1,0 +1,17 @@
+{
+  "name": "automacao-ui-cypress-hub-leitura",
+  "version": "1.0.0",
+  "description": "Testes de interface do Hub de Leitura com Cypress.",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "cypress": "^13.17.0"
+  }
+}

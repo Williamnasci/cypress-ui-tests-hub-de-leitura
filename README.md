@@ -95,3 +95,24 @@ describe('Responsividade em dispositivos móveis', () => {
 ```
 
 O código acima é apenas um exemplo de cobertura futura e não faz parte da suíte executada nesta entrega.
+
+## Exercício 2 - Fluxo End to End
+
+O arquivo `cypress/e2e/end-to-end.cy.js` cobre, em um único teste, o fluxo completo solicitado:
+
+1. geração de dados fictícios com Faker;
+2. cadastro de um novo usuário;
+3. validação do cadastro no dashboard;
+4. acesso à página de login;
+5. login com a conta recém-cadastrada;
+6. validação do usuário autenticado.
+
+O fluxo utiliza os comandos customizados `cy.preencherCadastro()` e `cy.login()`.
+
+Para executar somente o Exercício 2:
+
+```bash
+npx cypress run --spec cypress/e2e/end-to-end.cy.js
+```
+
+Resultado da validação local: 1 teste executado e aprovado.
